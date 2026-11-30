@@ -7,14 +7,14 @@
 | CIF | 47978792 |
 | Brand | ULMAPACKAGING |
 | Status | active |
-| Location | Orş. Pantelimon |
+| Location | Pantelimon |
 | Website | [https://www.ulmapackaging.ro](https://www.ulmapackaging.ro) |
 | Careers | [https://www.ulmapackaging.ro/lucreaza-cu-noi/](https://www.ulmapackaging.ro/lucreaza-cu-noi/) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-11-30 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-11-28T22:36:56.508Z_
+_Generated: 2026-11-30T18:01:29.030Z_
 
 ### Operator CNC
 
