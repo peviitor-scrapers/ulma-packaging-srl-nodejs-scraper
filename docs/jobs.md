@@ -10,11 +10,11 @@
 | Location | Orş. Pantelimon |
 | Website | [https://www.ulmapackaging.ro](https://www.ulmapackaging.ro) |
 | Careers | [https://www.ulmapackaging.ro/lucreaza-cu-noi/](https://www.ulmapackaging.ro/lucreaza-cu-noi/) |
-| Last Scraped | 2026-12-05 |
+| Last Scraped | 2026-12-06 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-05T15:01:11.439Z_
+_Generated: 2026-12-06T15:01:16.866Z_
 
 ### Operator CNC
 
