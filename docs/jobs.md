@@ -14,7 +14,7 @@
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-16T01:48:53.995Z_
+_Generated: 2026-12-16T16:35:49.249Z_
 
 ### Operator CNC
 
